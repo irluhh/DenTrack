@@ -30,8 +30,8 @@ nav a:hover {
 
 /* Homepage Logo */
 .logo-home {
-  width: 150px;
-  margin-bottom: -33px;
+  width: 185px;
+  margin-bottom: -71px;
   animation: fadeIn 1s ease-in-out;
 }
 
@@ -196,3 +196,4 @@ th, td {
   .title { font-size: 2.2rem; }
   .tagline { font-size: 1rem; }
 }
+
